@@ -39,6 +39,10 @@ The first and last 6 minutes of each episode get a 32-bit audio fingerprint ever
 
 `cargo build --release` with the MSVC Rust toolchain. The exe looks for the `player` and `ffmpeg` folders next to it or in a parent folder and keeps its data in `data`. `scripts/package.ps1` makes the release zip.
 
+## Support
+
+Tobasu is free. If it saved you from hitting skip a few hundred times, you can [sponsor me on GitHub](https://github.com/sponsors/misutesu-desu). Detection misses are worth reporting in [Issues](../../issues), with the series name.
+
 ## License
 
 GPL-3.0-or-later. The bundled mpv, uosc and FFmpeg are listed in [THIRD-PARTY.md](THIRD-PARTY.md).
